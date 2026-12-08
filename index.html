@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Wrong Clock &mdash; Consilience</title>
-<meta name="description" content="Why the Medical plan should follow the evidence, not the corporate calendar.">
+<title>Living Plan, Steady Core &mdash; Consilience</title>
+<meta name="description" content="A simple rule for when the Medical plan changes, and how much.">
 <meta name="robots" content="noindex, nofollow">
 
 <!-- Social / link preview -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Consilience">
-<meta property="og:title" content="The Wrong Clock">
-<meta property="og:description" content="Why the Medical plan should follow the evidence, not the corporate calendar.">
+<meta property="og:title" content="Living Plan, Steady Core">
+<meta property="og:description" content="A simple rule for when the Medical plan changes, and how much.">
 <meta property="og:url" content="https://consiliencestrategy.github.io/Evidence-driven-Medical-Planning/">
-<meta property="og:image" content="https://consiliencestrategy.github.io/Evidence-driven-Medical-Planning/Consilience_The_Wrong_Clock_preview.png">
+<meta property="og:image" content="https://consiliencestrategy.github.io/Evidence-driven-Medical-Planning/Consilience_Living_Plan_Steady_Core_preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Wrong Clock — a Consilience white paper on Medical planning">
+<meta property="og:image:alt" content="Living Plan, Steady Core — a Consilience white paper on Medical planning">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Wrong Clock">
-<meta name="twitter:description" content="Why the Medical plan should follow the evidence, not the corporate calendar.">
-<meta name="twitter:image" content="https://consiliencestrategy.github.io/Evidence-driven-Medical-Planning/Consilience_The_Wrong_Clock_preview.png">
+<meta name="twitter:title" content="Living Plan, Steady Core">
+<meta name="twitter:description" content="A simple rule for when the Medical plan changes, and how much.">
+<meta name="twitter:image" content="https://consiliencestrategy.github.io/Evidence-driven-Medical-Planning/Consilience_Living_Plan_Steady_Core_preview.png">
 <meta name="author" content="Christian Wasmer, Friederike Winter">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=DM+Serif+Display&display=swap');
@@ -144,6 +144,10 @@ body {
 .scope-grid ul { margin: 0; padding-left: 1.1rem; font-size: 0.92rem; line-height: 1.55; }
 .scope-grid li { margin-bottom: 0.3rem; }
 @media (max-width: 640px) { .scope-grid { grid-template-columns: 1fr; gap: 1rem; } }
+.scope-links { margin-top: 1.1rem; padding-top: 0.9rem; border-top: 1px solid var(--green-mid); }
+.scope-links h4 { font-size: 0.92rem; margin: 0 0 0.35rem; }
+.scope-links ul { margin: 0; padding-left: 1.1rem; font-size: 0.92rem; line-height: 1.55; }
+.scope-links li { margin-bottom: 0.3rem; }
 
 /* ── ARTICLE ── */
 .article-wrap { max-width: 780px; margin: 0 auto; padding: 3rem 2rem 4rem; }
@@ -554,6 +558,15 @@ h4 {
    inlined <svg> needs the equivalent rules to scale with the column. */
 figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 
+
+/* ── EXECUTIVE SUMMARY (draft) ── */
+.exec-summary figure { margin: 1.4rem 0 1.2rem; }
+/* Summary figure breaks out of the 780px text column on wide screens; text column unchanged */
+.exec-summary .fig-summary { width: min(1040px, 100vw - 48px); margin-left: calc((100% - min(1040px, 100vw - 48px)) / 2); }
+@media print { .exec-summary .fig-summary { width: 100%; margin-left: 0; } }
+.exec-bullets { margin: 1rem 0 0.5rem; padding-left: 1.2rem; }
+.exec-bullets li { margin-bottom: 0.6rem; line-height: 1.6; }
+@media print { .exec-summary { break-after: page; } }
 </style>
 </head>
 <body>
@@ -565,38 +578,260 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-eyebrow">Pre-release</div>
-    <h1>The Wrong Clock</h1>
-    <p class="hero-subtitle">Why the Medical plan should follow the evidence, not the corporate calendar.</p>
-    <p class="hero-meta">Christian Wasmer &amp; Friederike Winter &middot; Consilience &middot; November 13, 2026</p>
+    <h1>Living Plan, Steady Core</h1>
+    <p class="hero-subtitle">A simple rule for when the Medical plan changes, and how much.</p>
+    <p class="hero-meta">Christian Wasmer &amp; Friederike Winter &middot; Consilience &middot; December 8, 2026</p>
     <p class="hero-meta"><a href="https://www.consiliencestrategy.com">www.consiliencestrategy.com</a></p>
-    <p style="margin:0"><a class="pdf-link" href="Consilience_The_Wrong_Clock_2026-11-13.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Download PDF</span></a></p>
+    <p style="margin:0"><a class="pdf-link" href="Consilience_Living_Plan_Steady_Core_2026-12-08.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Download PDF</span></a></p>
   </div>
 </section>
 
 <article class="article-wrap">
 
 
-<hr class="section-break" style="margin-top:0">
-<h2>1 &middot; The downside of following corporate calendars</h2>
+<section class="exec-summary">
+<h2 style="margin-top:0">Executive summary</h2>
+<figure class="fig-summary">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 738" style="width:100%;height:auto;display:block" role="img" aria-label="One year of planning: the same signals and how teams act for annual-only planning, ad hoc changes, and a shared rule" font-family="'DM Sans', Arial, Helvetica, sans-serif">
+<title>One year of Medical planning, 3 ways of handling the same signals</title>
+<defs><marker id="sf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C8C8C"/></marker><marker id="sf-arr-n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2A3B4F"/></marker></defs>
+<rect width="900" height="738" fill="#FFFFFF"/>
+<rect x="12" y="50" width="876" height="118" rx="6" fill="#F1F3F6"/>
+<rect x="12" y="178" width="876" height="118" rx="6" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+<rect x="12" y="306" width="876" height="156" rx="6" fill="#FFFFFF" stroke="#DCDCDC" stroke-width="1"/>
+<rect x="12" y="472" width="876" height="140" rx="6" fill="#F6F9E8" stroke="#DCE7B0" stroke-width="1"/>
+<text x="170.0" y="15.0" font-size="11.5" fill="#2A3B4F" font-weight="700" text-anchor="middle">Plan and budget sign-off</text>
+<text x="880.0" y="15.0" font-size="11.5" fill="#2A3B4F" font-weight="700" text-anchor="end">Next sign-off</text>
+<text x="406.7" y="15.0" font-size="11.5" fill="#757575" font-weight="400" text-anchor="middle">Plan year starts</text>
+<line x1="170.0" y1="46" x2="880.0" y2="46" stroke="#E0E0E0" stroke-width="1"/>
+<line x1="170.0" y1="43" x2="170.0" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="170.0" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Sep</text>
+<line x1="229.2" y1="43" x2="229.2" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="229.2" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Oct</text>
+<line x1="288.3" y1="43" x2="288.3" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="288.3" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Nov</text>
+<line x1="347.5" y1="43" x2="347.5" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="347.5" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Dec</text>
+<line x1="406.7" y1="43" x2="406.7" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="406.7" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Jan</text>
+<line x1="465.8" y1="43" x2="465.8" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="465.8" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Feb</text>
+<line x1="525.0" y1="43" x2="525.0" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="525.0" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Mar</text>
+<line x1="584.2" y1="43" x2="584.2" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="584.2" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Apr</text>
+<line x1="643.3" y1="43" x2="643.3" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="643.3" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">May</text>
+<line x1="702.5" y1="43" x2="702.5" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="702.5" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Jun</text>
+<line x1="761.7" y1="43" x2="761.7" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="761.7" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Jul</text>
+<line x1="820.8" y1="43" x2="820.8" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="820.8" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Aug</text>
+<line x1="880.0" y1="43" x2="880.0" y2="49" stroke="#BDBDBD" stroke-width="1"/>
+<text x="880.0" y="38.0" font-size="11" fill="#757575" font-weight="400" text-anchor="middle">Sep</text>
+<line x1="170.0" y1="20" x2="170.0" y2="25" stroke="#2A3B4F" stroke-width="1.6"/>
+<line x1="170.0" y1="43" x2="170.0" y2="606" stroke="#2A3B4F" stroke-width="1.6"/>
+<line x1="880.0" y1="20" x2="880.0" y2="25" stroke="#2A3B4F" stroke-width="1.6"/>
+<line x1="880.0" y1="43" x2="880.0" y2="606" stroke="#2A3B4F" stroke-width="1.6"/>
+<line x1="406.7" y1="20" x2="406.7" y2="25" stroke="#757575" stroke-width="1"/>
+<line x1="347.5" y1="84" x2="347.5" y2="502" stroke="#CFCFCF" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="465.8" y1="84" x2="465.8" y2="502" stroke="#CFCFCF" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="584.2" y1="84" x2="584.2" y2="502" stroke="#CFCFCF" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="702.5" y1="84" x2="702.5" y2="502" stroke="#CFCFCF" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="24.0" y="78.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Signal</text>
+<text x="24.0" y="97.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">arrives on its</text>
+<text x="24.0" y="113.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">own schedule</text>
+<circle cx="347.5" cy="76" r="7" fill="#2A3B4F"/>
+<text x="347.5" y="102.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">Major</text>
+<text x="347.5" y="117.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">congress</text>
+<circle cx="465.8" cy="76" r="7" fill="#2A3B4F"/>
+<text x="465.8" y="102.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">Competitor</text>
+<text x="465.8" y="117.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">Phase 3 readout</text>
+<circle cx="584.2" cy="76" r="7" fill="#2A3B4F"/>
+<text x="584.2" y="102.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">Advisory</text>
+<text x="584.2" y="117.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">board input</text>
+<circle cx="702.5" cy="76" r="7" fill="#2A3B4F"/>
+<text x="702.5" y="102.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">Guideline</text>
+<text x="702.5" y="117.0" font-size="12" fill="#3F3F3F" font-weight="500" text-anchor="middle">update</text>
+<circle cx="180.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="195.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="210.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="225.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="240.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="255.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="270.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="285.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="300.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="315.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="330.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="345.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="360.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="375.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="390.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="405.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="420.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="435.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="450.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="465.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="480.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="495.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="510.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="525.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="540.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="555.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="570.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="585.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="600.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="615.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="630.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="645.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="660.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="675.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="690.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="705.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="720.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="735.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="750.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="765.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="780.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="795.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="810.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="825.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="840.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="855.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<circle cx="870.0" cy="140" r="2.3" fill="#8C8C8C"/>
+<text x="178.0" y="159.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">field insights, Medical Information requests (continuous)</text>
+<text x="24" y="198.0" font-size="10" fill="#757575" font-weight="700" letter-spacing="0.9">CURRENT EXTREME</text>
+<text x="24.0" y="218.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Annual only</text>
+<text x="24.0" y="237.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">signals wait for</text>
+<text x="24.0" y="253.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">the next cycle</text>
+<rect x="170.0" y="192" width="82.8" height="20" rx="3" fill="#56667A"/>
+<text x="211.4" y="206.0" font-size="11" fill="#FFFFFF" font-weight="500" text-anchor="middle">plan rollout</text>
+<rect x="738.0" y="192" width="142.0" height="20" rx="3" fill="#56667A"/>
+<text x="809.0" y="206.0" font-size="11" fill="#FFFFFF" font-weight="500" text-anchor="middle">next annual plan</text>
+<text x="495.4" y="206.0" font-size="11.5" fill="#757575" font-weight="500" text-anchor="middle">plan unchanged</text>
+<line x1="260.8" y1="202" x2="443.4" y2="202" stroke="#C9C9C9" stroke-width="1.2"/>
+<line x1="547.4" y1="202" x2="732.0" y2="202" stroke="#C9C9C9" stroke-width="1.2" marker-end="url(#sf-arr)"/>
+<circle cx="347.5" cy="230" r="3" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="351.5" y1="230" x2="877.0" y2="230" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#sf-arr)"/>
+<text x="355.5" y="226.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">waits 9 months</text>
+<circle cx="465.8" cy="246" r="3" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="469.8" y1="246" x2="877.0" y2="246" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#sf-arr)"/>
+<text x="473.8" y="242.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">waits 7 months</text>
+<circle cx="584.2" cy="262" r="3" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="588.2" y1="262" x2="877.0" y2="262" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#sf-arr)"/>
+<text x="592.2" y="258.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">waits 5 months</text>
+<circle cx="702.5" cy="278" r="3" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2"/>
+<line x1="706.5" y1="278" x2="877.0" y2="278" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#sf-arr)"/>
+<text x="710.5" y="274.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">waits 3 months</text>
+<text x="24" y="326.0" font-size="10" fill="#757575" font-weight="700" letter-spacing="0.9">CURRENT EXTREME</text>
+<text x="24.0" y="346.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Ad hoc</text>
+<text x="24.0" y="365.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">changes after</text>
+<text x="24.0" y="381.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">alignment, with delay</text>
+<rect x="347.5" y="320" width="82.8" height="18" rx="3" fill="#56667A"/>
+<text x="388.9" y="332.8" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="middle">alignment</text>
+<rect x="400.8" y="349.5" width="59.1" height="17" rx="8.5" fill="#E8DED4" stroke="#5A4430" stroke-width="1.2"/><text x="430.3" y="362.0" font-size="11.5" fill="#5A4430" font-weight="500" text-anchor="middle">tactics</text>
+<rect x="465.8" y="320" width="76.9" height="18" rx="3" fill="#56667A"/>
+<text x="504.3" y="332.8" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="middle">alignment</text>
+<rect x="510.0" y="349.5" width="65.5" height="17" rx="8.5" fill="#D1E0F2" stroke="#2F65A9" stroke-width="1.2"/><text x="542.8" y="362.0" font-size="11.5" fill="#2F65A9" font-weight="500" text-anchor="middle">strategy</text>
+<rect x="584.2" y="320" width="76.9" height="18" rx="3" fill="#56667A"/>
+<text x="622.6" y="332.8" font-size="10.5" fill="#FFFFFF" font-weight="500" text-anchor="middle">alignment</text>
+<rect x="631.5" y="349.5" width="59.1" height="17" rx="8.5" fill="#E8DED4" stroke="#5A4430" stroke-width="1.2"/><text x="661.1" y="362.0" font-size="11.5" fill="#5A4430" font-weight="500" text-anchor="middle">tactics</text>
+<rect x="655.5" y="373.5" width="94.1" height="17" rx="8.5" fill="#FFFFFF" stroke="#8C8C8C" stroke-width="1.2" stroke-dasharray="3 2"/><text x="702.5" y="386.0" font-size="11" fill="#757575" font-weight="500" text-anchor="middle">field answers</text>
+<line x1="170.0" y1="410" x2="877.0" y2="410" stroke="#9A9A9A" stroke-width="1.2" marker-end="url(#sf-arr)"/>
+<line x1="430.3" y1="405" x2="430.3" y2="415" stroke="#9A9A9A" stroke-width="1.4"/>
+<line x1="542.8" y1="405" x2="542.8" y2="415" stroke="#9A9A9A" stroke-width="1.4"/>
+<line x1="661.1" y1="405" x2="661.1" y2="415" stroke="#9A9A9A" stroke-width="1.4"/>
+<text x="300.2" y="404.0" font-size="11" fill="#757575" font-weight="500" text-anchor="middle">plan v1</text>
+<text x="486.5" y="404.0" font-size="11" fill="#757575" font-weight="500" text-anchor="middle">plan v2</text>
+<text x="601.9" y="404.0" font-size="11" fill="#757575" font-weight="500" text-anchor="middle">plan v3</text>
+<text x="770.5" y="404.0" font-size="11" fill="#757575" font-weight="500" text-anchor="middle">plan v4</text>
+<text x="178.0" y="450.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">data the plan has not taken up is answered individually in the field</text>
+<text x="24" y="492.0" font-size="10" fill="#6B7D00" font-weight="700" letter-spacing="0.9">PROPOSED</text>
+<text x="24.0" y="512.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Shared rule</text>
+<text x="24.0" y="531.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">decided soon after</text>
+<text x="24.0" y="547.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">arrival, at the level</text>
+<text x="24.0" y="563.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">affected</text>
+<rect x="347.5" y="486" width="23.7" height="18" rx="3" fill="#56667A"/>
+<rect x="341.6" y="515.5" width="59.1" height="17" rx="8.5" fill="#E8DED4" stroke="#5A4430" stroke-width="1.2"/><text x="371.2" y="528.0" font-size="11.5" fill="#5A4430" font-weight="500" text-anchor="middle">tactics</text>
+<rect x="465.8" y="486" width="26.6" height="18" rx="3" fill="#56667A"/>
+<rect x="459.7" y="515.5" width="65.5" height="17" rx="8.5" fill="#D1E0F2" stroke="#2F65A9" stroke-width="1.2"/><text x="492.5" y="528.0" font-size="11.5" fill="#2F65A9" font-weight="500" text-anchor="middle">strategy</text>
+<rect x="584.2" y="486" width="20.7" height="18" rx="3" fill="#56667A"/>
+<rect x="568.9" y="515.5" width="72.0" height="17" rx="8.5" fill="#FFFFFF" stroke="#D6D6D6" stroke-width="1.2"/><text x="604.9" y="528.0" font-size="11.5" fill="#A3A3A3" font-weight="500" text-anchor="middle">no change</text>
+<rect x="702.5" y="486" width="20.7" height="18" rx="3" fill="#56667A"/>
+<rect x="687.2" y="515.5" width="72.0" height="17" rx="8.5" fill="#EEEEEE" stroke="#8C8C8C" stroke-width="1.2"/><text x="723.2" y="528.0" font-size="11.5" fill="#3F3F3F" font-weight="500" text-anchor="middle">materials</text>
+<line x1="170.0" y1="554" x2="877.0" y2="554" stroke="#9AA86A" stroke-width="1.2" marker-end="url(#sf-arr)"/>
+<line x1="371.2" y1="549" x2="371.2" y2="559" stroke="#9AA86A" stroke-width="1.4"/>
+<line x1="492.5" y1="549" x2="492.5" y2="559" stroke="#9AA86A" stroke-width="1.4"/>
+<line x1="723.2" y1="549" x2="723.2" y2="559" stroke="#9AA86A" stroke-width="1.4"/>
+<text x="607.8" y="548.0" font-size="11" fill="#757575" font-weight="500" text-anchor="middle">one plan, updated where needed</text>
+<text x="178.0" y="576.0" font-size="11" fill="#757575" font-weight="400" text-anchor="start">A change at one level carries down to the levels below it, e.g., a strategy change also updates tactics and materials.</text>
+<line x1="172.0" y1="598" x2="273.2" y2="598" stroke="#2A3B4F" stroke-width="1.1" marker-start="url(#sf-arr-n)"/>
+<line x1="776.8" y1="598" x2="878.0" y2="598" stroke="#2A3B4F" stroke-width="1.1" marker-end="url(#sf-arr-n)"/>
+<text x="525.0" y="602.0" font-size="11.5" fill="#2A3B4F" font-weight="500" text-anchor="middle">the annual cycle stays for budget, review of the year, and individual objectives</text>
+<text x="24.0" y="642.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Each signal</text>
+<text x="24.0" y="660.0" font-size="12.5" fill="#757575" font-weight="400" text-anchor="start">passes 3 steps</text>
+<circle cx="175" cy="646" r="11.5" fill="#74007E"/>
+<text x="175.0" y="650.5" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<text x="195.0" y="643.0" font-size="13.5" fill="#2A3B4F" font-weight="700" text-anchor="start">Assess</text>
+<text x="195.0" y="659.0" font-size="12" fill="#757575" font-weight="400" text-anchor="start">which level, which direction</text>
+<circle cx="420" cy="646" r="11.5" fill="#74007E"/>
+<text x="420.0" y="650.5" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="440.0" y="643.0" font-size="13.5" fill="#2A3B4F" font-weight="700" text-anchor="start">Decide</text>
+<text x="440.0" y="659.0" font-size="12" fill="#757575" font-weight="400" text-anchor="start">cost of change against value</text>
+<circle cx="668" cy="646" r="11.5" fill="#74007E"/>
+<text x="668.0" y="650.5" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="688.0" y="643.0" font-size="13.5" fill="#2A3B4F" font-weight="700" text-anchor="start">Implement and communicate</text>
+<text x="688.0" y="659.0" font-size="12" fill="#757575" font-weight="400" text-anchor="start">also when nothing changes</text>
+<line x1="382" y1="646" x2="403" y2="646" stroke="#8C8C8C" stroke-width="1.4" marker-end="url(#sf-arr)"/>
+<line x1="624" y1="646" x2="651" y2="646" stroke="#8C8C8C" stroke-width="1.4" marker-end="url(#sf-arr)"/>
+<text x="24.0" y="699.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Levels</text>
+<rect x="170.0" y="685.5" width="205.0" height="17" rx="8.5" fill="#F3FCC0" stroke="#90A809" stroke-width="1.2"/><text x="272.5" y="698.0" font-size="11" fill="#90A809" font-weight="500" text-anchor="middle">aspirational narrative · rarely</text>
+<rect x="383.0" y="685.5" width="137.2" height="17" rx="8.5" fill="#D1E0F2" stroke="#2F65A9" stroke-width="1.2"/><text x="451.6" y="698.0" font-size="11" fill="#2F65A9" font-weight="500" text-anchor="middle">strategy · sometimes</text>
+<rect x="528.2" y="685.5" width="106.4" height="17" rx="8.5" fill="#E8DED4" stroke="#5A4430" stroke-width="1.2"/><text x="581.4" y="698.0" font-size="11" fill="#5A4430" font-weight="500" text-anchor="middle">tactics · often</text>
+<rect x="642.6" y="685.5" width="155.7" height="17" rx="8.5" fill="#EEEEEE" stroke="#8C8C8C" stroke-width="1.2"/><text x="720.4" y="698.0" font-size="11" fill="#3F3F3F" font-weight="500" text-anchor="middle">materials · continually</text>
+<rect x="806.2" y="685.5" width="69.4" height="17" rx="8.5" fill="#FFFFFF" stroke="#D6D6D6" stroke-width="1.2"/><text x="841.0" y="698.0" font-size="11" fill="#A3A3A3" font-weight="500" text-anchor="middle">no change</text>
+<text x="24.0" y="727.0" font-size="15" fill="#2A3B4F" font-weight="700" text-anchor="start">Effort</text>
+<rect x="170" y="714" width="44" height="16" rx="3" fill="#56667A"/>
+<text x="224.0" y="726.0" font-size="11.5" fill="#3F3F3F" font-weight="400" text-anchor="start">planning or alignment; the longer the block, the more time it takes</text>
+</svg>
+  <figcaption><strong>Summary figure &middot; One year of Medical planning, 3 ways of handling the same signals.</strong> Schematic; signals, timing, and decisions are illustrative.</figcaption>
+</figure>
+<ul class="exec-bullets">
+  <li>New evidence and insights (trial readouts, congress data, guideline updates, field insights) arrive on their own schedule. Companies sit at different points between two extremes: in some, the Medical plan changes only once a year and becomes outdated in between; in others, it changes frequently and ad hoc, after requests or repeated discussions. Monitoring that is becoming nearly free (with AI) likely increases the pressure on both.</li>
+  <li>Wherever a company stands, what is missing is a shared rule, agreed in advance, for which changes to make. We propose revising the plan at the level the new evidence affects, in 3 steps: assess, decide (no change is a valid outcome), and implement and communicate (figure above). Each step has a defined owner, including the assessment of whether to act at all.</li>
+  <li>The plan stays relevant for the team acting on it, as a reference it can rely on at all times. Requests for updates go through the same rule, so each has a defined path.</li>
+  <li>We expect less effort in total. The annual planning cycle keeps what it was designed for (budget, review of the year, individual objectives), and most other changes become smaller decisions at the level of tactics and materials. In fast-moving areas such as oncology, updates may still be frequent; however, the gain in quality may be worth it.</li>
+  <li>In our view, 4 prerequisites decide whether this works in practice: alignment with the global brand plan (GBP), a revision threshold set per asset, agreed limits for budget reallocation, and legal review per revision (section 4).</li>
+</ul>
+</section>
 
-<p>An asset&rsquo;s Medical plan is typically built and updated along the annual corporate calendar. 
-  Timelines mainly fit the budget cycle, and the &ldquo;final&rdquo; plan needs to be fully signed off before a new (fiscal) year begins. 
-  As a result, the plan&rsquo;s elements will be fixed without much consideration for when the underlying evidence may change.</p>
+<hr class="section-break">
+<h2>1 &middot; Plans that need to change</h2>
 
-<p>For example, an asset&rsquo;s 2027 Medical plan developed in H1 of 2026 had to be ready for leadership sign-off and budget submission by ~September. 
+<p>One of Medical Affairs&rsquo; key purposes is to interpret scientific evidence and discuss it with the medical community.
+  These discussions have to consider the latest trial readouts, congress presentations, guideline updates, and observations from interactions with thought leaders, the wider HCP community, and patients.</p>
+
+<p>The Medical plan provides the guidance to operate within, and it is usually built and updated along the annual corporate calendar, to fit the budget cycle.
+  As a result, the plan is fixed without much consideration for when the underlying evidence may change.</p>
+
+<p>For example, an asset&rsquo;s 2027 Medical plan developed in H1 2026 had to be ready for leadership sign-off and budget submission by ~September.
   As the field&rsquo;s main congress is still to happen in Q4, the plan may be outdated by the time it is put into action, leaving executing functions uncertain about its relevance.</p>
 
-<p>While relevant for strategic planning in general, this is particularly problematic for Medical Affairs, as one of its key purposes is to interpret scientific evidence and discuss it with the medical community.
-  So it is critical to consider the latest trial readouts, congress presentations, guideline updates, and observations from interactions with thought leaders, the wider HCP community, and patients.
-  And while landscape and congress monitoring are well established, updating an existing plan off-cycle is often seen as too much effort.
-  </p>
+<p>At the other extreme, the plan is still signed off in September, but leadership then requests updates with every congress, competitor readout, or new insight, and the team is stuck in endless revisions, spending more effort on aligning and updating the strategy than on executing it.</p>
 
-<p>
-  In this white paper we argue that letting science, not the corporate calendar, set the schedule for Medical planning not only improves the plan&rsquo;s relevance, but is also feasible in today&rsquo;s corporate environment.</p>
+<p>Monitoring is becoming easier and cheaper, with AI tools scanning publications, trial registries, and congress abstracts continuously to provide near real-time insights.
+  This can add to both problems, leading to even more update requests, or to the plan seeming outdated before it comes into effect.</p>
+
+<p>A clear process that defines the rules for which insights to act on, which changes to make, and who decides and whom to inform is critical at both ends of the spectrum, to ensure a relevant plan that can be acted on.</p>
+
+<p>In this white paper we argue that, with a steady core of aspirational narrative and strategy, letting science set the schedule for Medical planning not only improves the plan&rsquo;s relevance, but is also feasible in today&rsquo;s corporate environment when a clear process is agreed on.</p>
 
 <h3>Scope</h3>
 <div class="scope-box">
-  <p>This paper focuses on specific aspects of Medical planning; out-of-scope topics are still relevant and may be covered in future publications.</p>
+  <p>A signal can affect the Medical plan, the integrated evidence generation plan (IEGP), and/ or the global brand plan (GBP) at once, and changes go up to the level where the shared product strategy is decided.
+    This paper focuses on specific aspects of Medical planning; out-of-scope topics are still relevant and may be covered in future publications.</p>
   <div class="scope-grid">
     <div>
       <h4>In scope</h4>
@@ -613,6 +848,7 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
         <li>Regional and local adaptations of the global plan</li>
         <li>Lifecycle management decisions (e.g., new indications or formulations)</li>
         <li>Design of corporate budget and planning processes</li>
+        <li>Links between these plans, which vary by organization</li>
       </ul>
     </div>
   </div>
@@ -621,9 +857,9 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 <hr class="section-break">
 <h2>2 &middot; Focusing the adaptations where they are needed</h2>
 
-<p>Most Medical plans follow a similar hierarchy of elements, with a vision or aspirational narrative “on top,” strategy and tactics at its core, and materials supporting the execution. 
+<p>Most Medical plans follow a similar hierarchy of elements, with a vision or aspirational narrative “on top,” strategy and tactics below it, and materials supporting the execution. 
   Some elements tend to be relatively durable, e.g., the asset&rsquo;s aspirational narrative and the medical community it aims to address. 
-  Strategy may need adjustment more often, while most signals only affect tactics and materials (see Box A, below). 
+  Together with the strategy, which may need adjustment more often, they form a steady core that sets the plan&rsquo;s direction, while most signals only affect tactics and materials (see Table&nbsp;1, below). 
   </p>
 
 <p>While changes should be considered part of a living Medical plan, it is critical to focus updates on the elements that really need to change for the plan to remain effective. 
@@ -632,7 +868,7 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 
 
 
-<h3>Box A &middot; Levels of a Medical plan</h3>
+<h3>Table 1 &middot; Levels of a Medical plan</h3>
 
 <p class="box-intro">An asset&rsquo;s Medical plan is typically structured into 4 hierarchical levels: aspirational narrative, strategy, tactics, materials.</p>
 
@@ -643,13 +879,14 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
     <tr><th>Level</th><th>What it defines</th><th>Changes</th><th>Decided by</th></tr>
   </thead>
   <tbody>
-    <tr><td>Aspirational narrative</td><td>an asset&rsquo;s aim: whom to benefit and how</td><td>rarely</td><td>Medical leadership in discussion with cross-functional leadership</td></tr>
-    <tr><td>Strategy</td><td>the path, and what is required to follow it</td><td>sometimes</td><td>full Medical team; input from cross-functional leadership if relevant</td></tr>
-    <tr><td>Tactics incl. interdependencies</td><td>anything needed to stay on the path</td><td>often</td><td>all subfunctions involved and dependent</td></tr>
-    <tr><td>Materials</td><td>any content (logic, evidence, references, etc.) used in tactics</td><td>continually</td><td>typically one subfunction</td></tr>
+    <tr><td>Aspirational narrative</td><td>an asset&rsquo;s aim: whom to benefit and how</td><td>rarely</td><td>Medical leadership in discussion with cross-functional leadership<br><strong>Final say:</strong> global Medical lead for the asset</td></tr>
+    <tr><td>Strategy</td><td>the path, and what is required to follow it</td><td>sometimes</td><td>full Medical team; input from cross-functional leadership if relevant<br><strong>Final say:</strong> global Medical lead for the asset</td></tr>
+    <tr><td>Tactics incl. interdependencies</td><td>anything needed to stay on the path</td><td>often</td><td>all subfunctions involved and dependent<br><strong>Final say:</strong> Medical lead or a named delegate</td></tr>
+    <tr><td>Materials</td><td>any content (logic, evidence, references, etc.) used in tactics</td><td>continually</td><td>typically one subfunction<br><strong>Final say:</strong> the subfunction lead</td></tr>
   </tbody>
 </table>
 </div>
+<p class="table-note">Titles vary by organization; what matters is that each level has one named person with the final say.</p>
 <div class="categories">
   <div class="cat-card">
     <p><strong>A workable aspirational narrative </strong>is a target product profile spelled out in medical and scientific form: concrete enough to yield testable hypotheses and exclusively supported by positions that data can confirm or falsify. (Otherwise, it is an intention, not a scientific position, and should have no place in Medical Affairs.)</p>
@@ -3091,7 +3328,7 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 <p>Finally, in step 3, changes are written into the plan, downstream materials are updated, and execution continues. 
   Clear communication of such updates is critical to maintain the team&rsquo;s buy-in and alignment.</p>
 
-<h3>Table 1 &middot; Example signals, assessments, and decisions</h3>
+<h3>Table 2 &middot; Example signals, assessments, and decisions</h3>
 
 
 <div class="wp-table-wrap">
@@ -3160,10 +3397,14 @@ figure svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
 <hr class="section-break">
 <h2>5 &middot; Summary</h2>
 
-<p> 
-  A Medical plan updated as new evidence and insights arrive will become a reliable reference for the Medical Affairs team, available at all times.  
-  The annual cycle continues to do what it was designed for: reconcile the budget, review the year, and set individual objectives. 
-  Medical Affairs holds its external communication to the standard of the latest evidence; we believe its planning should meet the same standard.</p>
+<p>Companies sit at different points between two extremes. In some, the Medical plan changes only in annual cycles; in others, it changes frequently, following leadership requests or repeated discussions.
+  Wherever a company stands, what is missing is a shared rule, agreed in advance, for which changes to make, when, at which level, and who decides.</p>
+
+<p>With such a rule, we expect less effort in total. The annual planning cycle keeps what it was designed for (budget, review of the year, individual objectives).
+  The aspirational narrative and strategy form a steady core, and most other changes become smaller decisions at the level of tactics and materials, taken when a signal arrives.
+  In fast-moving areas such as oncology, updates may still be frequent; however, the gain in quality may be worth it, as it results in a plan the Medical team can rely on at all times.</p>
+
+<p>Medical Affairs holds its external communication to the standard of the latest evidence; we believe its planning should meet the same standard.</p>
 
 
   <div class="author-section">
